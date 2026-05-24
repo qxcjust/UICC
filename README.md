@@ -85,15 +85,27 @@ The AAR file will be generated in `uicc-library/build/outputs/aar/`.
 
 To publish to GitHub Packages:
 
+### 1. Configure credentials
+
+Copy `gradle.properties.example` to `gradle.properties`:
+
 ```bash
-./gradlew :uicc-library:publish
+cp gradle.properties.example gradle.properties
 ```
 
-Make sure to set up your GitHub credentials in `gradle.properties`:
+Edit `gradle.properties` and add your GitHub credentials:
 
 ```properties
 gpr.user=YOUR_GITHUB_USERNAME
 gpr.key=YOUR_GITHUB_TOKEN
+```
+
+**Note:** Never commit `gradle.properties` to version control as it contains sensitive information.
+
+### 2. Publish
+
+```bash
+./gradlew :uicc-library:publish
 ```
 
 ## License
