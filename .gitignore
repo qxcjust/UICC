@@ -91,3 +91,6 @@ local.properties
 build/
 *.aar
 *.pom
+
+# Local configuration (contains sensitive data)
+local.properties
