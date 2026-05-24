@@ -1,0 +1,290 @@
+<mxfile host="app.diagrams.net" modified="2026-05-24T15:30:00.000Z" agent="Mozilla/5.0" version="21.7.2" type="device">
+  <diagram name="UICC Library Architecture" id="uicc-architecture">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- Title -->
+        <mxCell id="title" value="UICC Library - Reusable HMI Component" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="350" y="20" width="500" height="40" as="geometry"/>
+        </mxCell>
+        
+        <!-- Subtitle: Reusability -->
+        <mxCell id="subtitle" value="Build Once, Use Everywhere - 一次构建,多处复用" style="text;html=1;strokeColor=none;fillColor=#FFF2CC;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=14;fontStyle=2;strokeWidth=2;gradientColor=#FFE599;" vertex="1" parent="1">
+          <mxGeometry x="350" y="65" width="500" height="30" as="geometry"/>
+        </mxCell>
+        
+        <!-- Section 1: Project Structure -->
+        <mxCell id="section1-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="520" height="280" as="geometry"/>
+        </mxCell>
+        <mxCell id="section1-title" value="Project Structure" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="85" width="520" height="30" as="geometry"/>
+        </mxCell>
+        
+        <!-- uicc-library module -->
+        <mxCell id="lib-module" value="uicc-library" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="60" y="125" width="220" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="lib-src" value="src/main/java&#xa;- UICCListView.kt&#xa;- adapter/&#xa;- model/" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="lib-module">
+          <mxGeometry y="30" width="220" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="lib-res" value="src/main/res&#xa;- layout/&#xa;- values/" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="lib-module">
+          <mxGeometry y="100" width="220" height="40" as="geometry"/>
+        </mxCell>
+        
+        <!-- sample-app module -->
+        <mxCell id="app-module" value="sample-app" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="320" y="125" width="220" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="app-main" value="MainActivity.kt&#xa;activity_main.xml" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="app-module">
+          <mxGeometry y="30" width="220" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="app-dep" value="Dependency:&#xa;com.uicc:uicc-library:1.0.0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#FF0000;" vertex="1" parent="app-module">
+          <mxGeometry y="80" width="220" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Dependency arrow -->
+        <mxCell id="dep-arrow" value="uses" style="endArrow=classic;html=1;strokeColor=#FF0000;strokeWidth=2;dashed=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="310" y="195" as="sourcePoint"/>
+            <mxPoint x="290" y="195" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Build Output -->
+        <mxCell id="build-output" value="Build Output" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="60" y="285" width="480" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="aar-file" value="uicc-library-release.aar (14KB)" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="build-output">
+          <mxGeometry y="30" width="480" height="30" as="geometry"/>
+        </mxCell>
+        
+        <!-- Section 2: Publishing Workflow -->
+        <mxCell id="section2-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="600" y="80" width="520" height="280" as="geometry"/>
+        </mxCell>
+        <mxCell id="section2-title" value="Publishing to GitHub Packages" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="600" y="85" width="520" height="30" as="geometry"/>
+        </mxCell>
+        
+        <!-- Step 1: Configure -->
+        <mxCell id="step1" value="1. Configure Credentials" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="620" y="125" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="step1-detail" value="gradle.properties:&#xa;gpr.user=qxcjust&#xa;gpr.key=ghp_..." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#FF0000;" vertex="1" parent="1">
+          <mxGeometry x="620" y="180" width="180" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- Step 2: Build -->
+        <mxCell id="step2" value="2. Build Library" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="125" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="step2-detail" value="./gradlew :uicc-library:assembleRelease" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="820" y="180" width="180" height="30" as="geometry"/>
+        </mxCell>
+        
+        <!-- Step 3: Publish -->
+        <mxCell id="step3" value="3. Publish to GitHub" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="620" y="240" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="step3-detail" value="./gradlew :uicc-library:publish" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="620" y="295" width="180" height="30" as="geometry"/>
+        </mxCell>
+        
+        <!-- Step 4: Verify -->
+        <mxCell id="step4" value="4. Verify Package" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="240" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="step4-detail" value="github.com/qxcjust/UICC/packages" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="820" y="295" width="180" height="30" as="geometry"/>
+        </mxCell>
+        
+        <!-- Flow arrows -->
+        <mxCell id="arrow1-2" value="" style="endArrow=classic;html=1;strokeColor=#9673a6;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="800" y="150" as="sourcePoint"/>
+            <mxPoint x="820" y="150" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow2-3" value="" style="endArrow=classic;html=1;strokeColor=#9673a6;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="710" y="175" as="sourcePoint"/>
+            <mxPoint x="710" y="240" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow3-4" value="" style="endArrow=classic;html=1;strokeColor=#9673a6;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="800" y="265" as="sourcePoint"/>
+            <mxPoint x="820" y="265" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Section 3: CI/CD Pipeline -->
+        <mxCell id="section3-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="380" width="1080" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="section3-title" value="GitHub Actions CI/CD Pipeline" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="385" width="1080" height="30" as="geometry"/>
+        </mxCell>
+        
+        <!-- Trigger -->
+        <mxCell id="trigger" value="Git Tag Push&#xa;v1.0.0" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="80" y="435" width="100" height="100" as="geometry"/>
+        </mxCell>
+        
+        <!-- Build Job -->
+        <mxCell id="build-job" value="Build Job" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="220" y="425" width="200" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="build-step1" value="Checkout Code" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="build-job">
+          <mxGeometry y="30" width="200" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="build-step2" value="Setup JDK 17" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="build-job">
+          <mxGeometry y="55" width="200" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="build-step3" value="Build AAR" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="build-job">
+          <mxGeometry y="80" width="200" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="build-step4" value="Upload Artifact" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="build-job">
+          <mxGeometry y="105" width="200" height="25" as="geometry"/>
+        </mxCell>
+        
+        <!-- Publish Job -->
+        <mxCell id="publish-job" value="Publish Job" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="460" y="425" width="200" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="pub-step1" value="Checkout Code" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="publish-job">
+          <mxGeometry y="30" width="200" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="pub-step2" value="Setup JDK 17" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="publish-job">
+          <mxGeometry y="55" width="200" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="pub-step3" value="Publish to GitHub Packages" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#FF0000;" vertex="1" parent="publish-job">
+          <mxGeometry y="80" width="200" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="pub-step4" value="Uses GITHUB_TOKEN" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=2;" vertex="1" parent="publish-job">
+          <mxGeometry y="105" width="200" height="25" as="geometry"/>
+        </mxCell>
+        
+        <!-- Result -->
+        <mxCell id="result" value="Package Published&#xa;com.uicc:uicc-library:1.0.0" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="700" y="435" width="100" height="100" as="geometry"/>
+        </mxCell>
+        
+        <!-- CI/CD Arrows -->
+        <mxCell id="ci-arrow1" value="" style="endArrow=classic;html=1;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="485" as="sourcePoint"/>
+            <mxPoint x="220" y="485" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ci-arrow2" value="" style="endArrow=classic;html=1;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="420" y="485" as="sourcePoint"/>
+            <mxPoint x="460" y="485" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ci-arrow3" value="" style="endArrow=classic;html=1;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="660" y="485" as="sourcePoint"/>
+            <mxPoint x="700" y="485" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Section 4: Usage in Other Projects -->
+        <mxCell id="section4-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9E6;strokeColor=#D6B656;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="40" y="580" width="1080" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="section4-title" value="🔄 Reusability - Library Can Be Used in Multiple Projects" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#B8860B;" vertex="1" parent="1">
+          <mxGeometry x="40" y="585" width="1080" height="30" as="geometry"/>
+        </mxCell>
+        
+        <!-- Consumer Project 1 -->
+        <mxCell id="consumer1" value="Project A&#xa;(Sample App)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="60" y="630" width="180" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="consumer1-desc" value="✓ Already using&#xa;✓ Tested on device&#xa;✓ Version: 1.0.0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;fontSize=10;" vertex="1" parent="consumer1">
+          <mxGeometry y="30" width="180" height="120" as="geometry"/>
+        </mxCell>
+        
+        <!-- Consumer Project 2 -->
+        <mxCell id="consumer2" value="Project B&#xa;(Your App)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="260" y="630" width="180" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="consumer2-desc" value="✓ Add dependency&#xa;✓ Configure repo&#xa;✓ Ready to use" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;fontSize=10;" vertex="1" parent="consumer2">
+          <mxGeometry y="30" width="180" height="120" as="geometry"/>
+        </mxCell>
+        
+        <!-- Consumer Project 3 -->
+        <mxCell id="consumer3" value="Project C&#xa;(Future App)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="460" y="630" width="180" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="consumer3-desc" value="✓ Same package&#xa;✓ No rebuild needed&#xa;✓ Instant integration" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;fontSize=10;" vertex="1" parent="consumer3">
+          <mxGeometry y="30" width="180" height="120" as="geometry"/>
+        </mxCell>
+        
+        <!-- More projects indicator -->
+        <mxCell id="more-projects" value="...∞ More Projects" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="660" y="675" width="80" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Central Package Repository -->
+        <mxCell id="central-repo" value="📦 GitHub Packages&#xa;(com.uicc:uicc-library:1.0.0)&#xa;&#xa;Single Source of Truth" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;strokeWidth=3;gradientColor=#7EA6E0;" vertex="1" parent="1">
+          <mxGeometry x="560" y="640" width="200" height="130" as="geometry"/>
+        </mxCell>
+        
+        <!-- Download Arrows to multiple projects -->
+        <mxCell id="download-arrow1" value="uses" style="endArrow=classic;html=1;strokeColor=#82B366;strokeWidth=2;entryX=1;entryY=0.5;" edge="1" parent="1" target="consumer1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="560" y="705" as="sourcePoint"/>
+            <mxPoint x="240" y="705" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="download-arrow2" value="uses" style="endArrow=classic;html=1;strokeColor=#6C8EBF;strokeWidth=2;entryX=1;entryY=0.5;" edge="1" parent="1" target="consumer2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="560" y="705" as="sourcePoint"/>
+            <mxPoint x="440" y="705" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="download-arrow3" value="uses" style="endArrow=classic;html=1;strokeColor=#9673A6;strokeWidth=2;entryX=1;entryY=0.5;" edge="1" parent="1" target="consumer3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="560" y="705" as="sourcePoint"/>
+            <mxPoint x="640" y="705" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="download-arrow4" value="uses" style="endArrow=classic;html=1;strokeColor=#B85450;strokeWidth=2;dashed=1;entryX=0.5;entryY=1;" edge="1" parent="1" target="more-projects">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="660" y="705" as="sourcePoint"/>
+            <mxPoint x="700" y="755" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Security Note -->
+        <mxCell id="security-note" value="⚠️ Security: gradle.properties is in .gitignore (not shared)" style="text;html=1;strokeColor=#FF0000;fillColor=#F8CECC;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=11;fontColor=#FF0000;" vertex="1" parent="1">
+          <mxGeometry x="60" y="790" width="400" height="25" as="geometry"/>
+        </mxCell>
+        
+        <!-- Version Management -->
+        <mxCell id="version-mgmt" value="📌 Version Management:\nUpdate library → Publish new version → Projects update dependency" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=2;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="480" y="790" width="360" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- Key Files Summary -->
+        <mxCell id="key-files-summary" value="🔑 Key Files:\n• settings.gradle (repo config)\n• build.gradle (dependency)\n• gradle.properties (credentials)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=2;fontSize=10;align=left;verticalAlign=top;spacing=3;" vertex="1" parent="1">
+          <mxGeometry x="860" y="790" width="260" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- Benefits Box -->
+        <mxCell id="benefits" value="✨ Reusability Benefits:\n• Build once, use everywhere\n• No need to rebuild library\n• Centralized version management\n• Easy updates across projects\n• Consistent UI/UX" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;fontSize=11;align=left;verticalAlign=top;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="760" y="630" width="320" height="150" as="geometry"/>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
