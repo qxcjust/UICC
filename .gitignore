@@ -94,3 +94,4 @@ build/
 
 # Local configuration (contains sensitive data)
 local.properties
+gradle.properties
