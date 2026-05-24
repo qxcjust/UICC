@@ -60,7 +60,7 @@ afterEvaluate {
                 pom {
                     name = 'UICC Library'
                     description = 'A custom HMI list view library for Android'
-                    url = 'https://github.com/yourusername/UICC'
+                    url = 'https://github.com/qxcjust/UICC'
                     
                     licenses {
                         license {
@@ -71,16 +71,16 @@ afterEvaluate {
                     
                     developers {
                         developer {
-                            id = 'yourid'
-                            name = 'Your Name'
-                            email = 'your.email@example.com'
+                            id = 'qxcjust'
+                            name = 'qxcjust'
+                            email = 'qxcjust@example.com'
                         }
                     }
                     
                     scm {
-                        connection = 'scm:git:git://github.com/yourusername/UICC.git'
-                        developerConnection = 'scm:git:ssh://github.com/yourusername/UICC.git'
-                        url = 'https://github.com/yourusername/UICC'
+                        connection = 'scm:git:git://github.com/qxcjust/UICC.git'
+                        developerConnection = 'scm:git:ssh://github.com/qxcjust/UICC.git'
+                        url = 'https://github.com/qxcjust/UICC'
                     }
                 }
             }
@@ -89,10 +89,10 @@ afterEvaluate {
         repositories {
             maven {
                 name = "GitHubPackages"
-                url = uri("https://maven.pkg.github.com/yourusername/UICC")
+                url = uri("https://maven.pkg.github.com/qxcjust/UICC")
                 credentials {
-                    username = project.findProperty("gpr.user") ?: System.getenv("USERNAME")
-                    password = project.findProperty("gpr.key") ?: System.getenv("TOKEN")
+                    username = project.findProperty("gpr.user") ?: System.getenv("GPR_USER")
+                    password = project.findProperty("gpr.key") ?: System.getenv("GPR_KEY")
                 }
             }
         }
