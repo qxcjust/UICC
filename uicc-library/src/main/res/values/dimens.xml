@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 默认尺寸 -->
+    <dimen name="uicc_item_padding">16dp</dimen>
+    <dimen name="uicc_icon_size">48dp</dimen>
+    <dimen name="uicc_title_text_size">16sp</dimen>
+    <dimen name="uicc_subtitle_text_size">14sp</dimen>
+    <dimen name="uicc_divider_height">1dp</dimen>
+    <dimen name="uicc_corner_radius">8dp</dimen>
+    <dimen name="uicc_elevation">2dp</dimen>
+</resources>

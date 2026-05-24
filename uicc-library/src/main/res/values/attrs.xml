@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="UICCListView">
+        <!-- 列表项背景色 -->
+        <attr name="itemBackgroundColor" format="color" />
+        <!-- 选中项背景色 -->
+        <attr name="selectedItemBackgroundColor" format="color" />
+        <!-- 分隔线颜色 -->
+        <attr name="dividerColor" format="color" />
+        <!-- 分隔线高度 -->
+        <attr name="dividerHeight" format="dimension" />
+        <!-- 圆角半径 -->
+        <attr name="cornerRadius" format="dimension" />
+        <!-- 阴影高度 -->
+        <attr name="elevation" format="dimension" />
+        <!-- 标题文字大小 -->
+        <attr name="titleTextSize" format="dimension" />
+        <!-- 副标题文字大小 -->
+        <attr name="subtitleTextSize" format="dimension" />
+        <!-- 图标大小 -->
+        <attr name="iconSize" format="dimension" />
+        <!-- 是否显示图标 -->
+        <attr name="showIcon" format="boolean" />
+        <!-- 是否显示分隔线 -->
+        <attr name="showDivider" format="boolean" />
+        <!-- 内边距 -->
+        <attr name="itemPadding" format="dimension" />
+    </declare-styleable>
+</resources>

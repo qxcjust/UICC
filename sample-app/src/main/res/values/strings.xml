@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UICC Sample</string>
+    <string name="sample_title">UICC List HMI Demo</string>
+    <string name="selected_item">选中项: %s</string>
+</resources>
