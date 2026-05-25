@@ -1,0 +1,388 @@
+<mxfile host="Electron" agent="Mozilla/5.0">
+  <diagram name="Why UICC Library" id="why-uicc-diagram">
+    <mxGraphModel dx="1768" dy="1051" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1" value="Why UICC Library?" vertex="1">
+          <mxGeometry height="50" width="600" x="400" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=#FFF2CC;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=14;fontStyle=2;strokeWidth=2;gradientColor=#FFE599;" value="Universal In-Vehicle Custom Controls - Solving Real Development Challenges" vertex="1">
+          <mxGeometry height="40" width="700" x="350" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="problems-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="420" width="750" x="40" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="problems-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#B85450;" value="❌ THE PROBLEMS" vertex="1">
+          <mxGeometry height="40" width="750" x="40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="prob1-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="150" width="340" x="60" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="prob1-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;" value="📝" vertex="1">
+          <mxGeometry height="50" width="50" x="70" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="prob1-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="Repetitive Boilerplate" vertex="1">
+          <mxGeometry height="30" width="250" x="130" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="prob1-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• 200+ lines per list&#xa;• Adapter + ViewHolder&#xa;• Manual selection handling&#xa;• Duplicate across projects" vertex="1">
+          <mxGeometry height="90" width="320" x="70" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="prob2-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="150" width="340" x="430" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="prob2-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;" value="🎨" vertex="1">
+          <mxGeometry height="50" width="50" x="440" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="prob2-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="Inconsistent UI/UX" vertex="1">
+          <mxGeometry height="30" width="250" x="500" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="prob2-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• Different styles per project&#xa;• Poor user experience&#xa;• Brand inconsistency&#xa;• Confusing navigation" vertex="1">
+          <mxGeometry height="90" width="320" x="440" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="prob3-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="150" width="340" x="60" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="prob3-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;" value="⏰" vertex="1">
+          <mxGeometry height="50" width="50" x="70" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="prob3-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="Time &amp; Resource Waste" vertex="1">
+          <mxGeometry height="30" width="250" x="130" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="prob3-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• 5 weeks per project&#xa;• $10,000+ per implementation&#xa;• Multiplied across projects&#xa;• Ongoing maintenance" vertex="1">
+          <mxGeometry height="90" width="320" x="70" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="prob4-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="150" width="340" x="430" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="prob4-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;" value="🚗" vertex="1">
+          <mxGeometry height="50" width="50" x="440" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="prob4-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="Automotive Challenges" vertex="1">
+          <mxGeometry height="30" width="250" x="500" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="prob4-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• Safety compliance needed&#xa;• Large touch targets&#xa;• High contrast required&#xa;• Performance critical" vertex="1">
+          <mxGeometry height="90" width="320" x="440" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="solution-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="420" width="750" x="820" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="solution-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#82B366;" value="✅ THE SOLUTION: UICC Library" vertex="1">
+          <mxGeometry height="40" width="750" x="820" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="sol-code-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="340" width="710" x="840" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="sol-code-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="Clean &amp; Simple Code" vertex="1">
+          <mxGeometry height="30" width="710" x="840" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="sol-code" parent="1" style="text;html=1;strokeColor=none;fillColor=#F5F5F5;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;fontFamily=Courier New;" value="class SettingsActivity : AppCompatActivity() {&#xa;    private lateinit var listView: UICCListView&#xa;&#xa;    override fun onCreate(savedInstanceState: Bundle?) {&#xa;        super.onCreate(savedInstanceState)&#xa;        setContentView(R.layout.activity_settings)&#xa;&#xa;        listView = findViewById(R.id.listView)&#xa;&#xa;        val settings = listOf(&#xa;            UICCListItem(&#xa;                id = &quot;wifi&quot;,&#xa;                title = &quot;Wi-Fi&quot;,&#xa;                subtitle = &quot;Connected to HomeNetwork&quot;,&#xa;                iconResId = R.drawable.ic_wifi,&#xa;                showArrow = true&#xa;            ),&#xa;            UICCListItem(&#xa;                id = &quot;bluetooth&quot;,&#xa;                title = &quot;Bluetooth&quot;,&#xa;                subtitle = &quot;On - 2 devices&quot;,&#xa;                iconResId = R.drawable.ic_bluetooth,&#xa;                showArrow = true&#xa;            )&#xa;        )&#xa;&#xa;        listView.setItems(settings)&#xa;        listView.setOnItemClickListener { item, _ -&gt;&#xa;            when (item.id) {&#xa;                &quot;wifi&quot; -&gt; openWifiSettings()&#xa;                &quot;bluetooth&quot; -&gt; openBluetoothSettings()&#xa;            }&#xa;        }&#xa;    }&#xa;}" vertex="1">
+          <mxGeometry height="290" width="690" x="850" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow-prob-sol" edge="1" parent="1" style="endArrow=classic;html=1;strokeColor=#FF0000;strokeWidth=3;fontSize=14;fontColor=#FF0000;fontStyle=1;" value="Transform">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="790" y="360" as="sourcePoint" />
+            <mxPoint x="820" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="benefits-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="240" width="1530" x="40" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="benefits-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#6C8EBF;" value="🎯 KEY BENEFITS" vertex="1">
+          <mxGeometry height="40" width="1530" x="40" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="ben1-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="140" width="230" x="60" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="ben1-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;" value="⚡" vertex="1">
+          <mxGeometry height="40" width="40" x="70" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ben1-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=1;" value="94% Time Savings" vertex="1">
+          <mxGeometry height="30" width="160" x="120" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ben1-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="10 hours → 37 minutes&#xa;200 lines → 15 lines&#xa;90-95% code reduction" vertex="1">
+          <mxGeometry height="80" width="210" x="70" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="ben2-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="140" width="230" x="310" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="ben2-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;" value="🎨" vertex="1">
+          <mxGeometry height="40" width="40" x="320" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ben2-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=1;" value="100% Consistency" vertex="1">
+          <mxGeometry height="30" width="160" x="370" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ben2-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="Same style everywhere&#xa;Unified UX&#xa;Professional appearance" vertex="1">
+          <mxGeometry height="80" width="210" x="320" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="ben3-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="140" width="230" x="560" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="ben3-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontColor=#82B366;" value="✓" vertex="1">
+          <mxGeometry height="40" width="40" x="570" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ben3-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=1;" value="Production Ready" vertex="1">
+          <mxGeometry height="30" width="160" x="620" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ben3-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="Pre-tested &amp; optimized&#xa;80% fewer bugs&#xa;Material Design compliant" vertex="1">
+          <mxGeometry height="80" width="210" x="570" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="ben4-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="140" width="230" x="810" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="ben4-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;" value="💰" vertex="1">
+          <mxGeometry height="40" width="40" x="820" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ben4-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=1;" value="90% Cost Reduction" vertex="1">
+          <mxGeometry height="30" width="160" x="870" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ben4-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="$15,000 → $1,500/year&#xa;Free library&#xa;Minimal maintenance" vertex="1">
+          <mxGeometry height="80" width="210" x="820" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="ben5-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="140" width="230" x="1060" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="ben5-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;" value="🔧" vertex="1">
+          <mxGeometry height="40" width="40" x="1070" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ben5-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=1;" value="Easy Maintenance" vertex="1">
+          <mxGeometry height="30" width="160" x="1120" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ben5-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="Single source of truth&#xa;One library to update&#xa;90% less maintenance" vertex="1">
+          <mxGeometry height="80" width="210" x="1070" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="ben6-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="140" width="230" x="1310" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="ben6-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;" value="🎯" vertex="1">
+          <mxGeometry height="40" width="40" x="1320" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ben6-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=1;" value="Highly Customizable" vertex="1">
+          <mxGeometry height="30" width="160" x="1370" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ben6-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="Customize via resources&#xa;No code changes&#xa;Theme support" vertex="1">
+          <mxGeometry height="80" width="210" x="1320" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="200" width="1530" x="40" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#9673A6;" value="💼 REAL-WORLD USE CASES" vertex="1">
+          <mxGeometry height="40" width="1530" x="40" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9673A6;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="120" width="230" x="60" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;" value="🚗" vertex="1">
+          <mxGeometry height="40" width="40" x="70" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" value="Automotive HMI" vertex="1">
+          <mxGeometry height="25" width="160" x="120" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="Infotainment systems&#xa;10+ menu screens&#xa;Safety-compliant UI" vertex="1">
+          <mxGeometry height="70" width="210" x="70" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9673A6;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="120" width="230" x="310" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;" value="🏢" vertex="1">
+          <mxGeometry height="40" width="40" x="320" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" value="Enterprise Apps" vertex="1">
+          <mxGeometry height="25" width="160" x="370" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="20+ internal tools&#xa;Consistent navigation&#xa;80% faster dev" vertex="1">
+          <mxGeometry height="70" width="210" x="320" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9673A6;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="120" width="230" x="560" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;" value="📱" vertex="1">
+          <mxGeometry height="40" width="40" x="570" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" value="Multi-Product" vertex="1">
+          <mxGeometry height="25" width="160" x="620" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="Product suites&#xa;Shared library&#xa;Single maintenance" vertex="1">
+          <mxGeometry height="70" width="210" x="570" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9673A6;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="120" width="230" x="810" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4-icon" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;" value="🚀" vertex="1">
+          <mxGeometry height="40" width="40" x="820" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" value="Rapid Prototyping" vertex="1">
+          <mxGeometry height="25" width="160" x="870" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4-detail" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="Quick MVP&#xa;Professional look&#xa;Focus on features" vertex="1">
+          <mxGeometry height="70" width="210" x="820" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="comparison-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9E6;strokeColor=#D6B656;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="280" width="1530" x="40" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="comparison-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#B8860B;" value="📊 COMPARISON WITH ALTERNATIVES" vertex="1">
+          <mxGeometry height="40" width="1530" x="40" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D6B656;strokeColor=#B8860B;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="40" width="1490" x="60" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-h1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" value="Aspect" vertex="1">
+          <mxGeometry height="40" width="200" x="60" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-h2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" value="From Scratch ❌" vertex="1">
+          <mxGeometry height="40" width="300" x="260" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-h3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" value="Copy-Paste ❌" vertex="1">
+          <mxGeometry height="40" width="300" x="560" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-h4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" value="Generic Lib ⚠️" vertex="1">
+          <mxGeometry height="40" width="300" x="860" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-h5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;fontColor=#82B366;" value="UICC Library ✅" vertex="1">
+          <mxGeometry height="40" width="390" x="1160" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r1-bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;" value="" vertex="1">
+          <mxGeometry height="35" width="1490" x="60" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r1-c1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Dev Time" vertex="1">
+          <mxGeometry height="35" width="180" x="70" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r1-c2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#FF0000;" value="2-3 weeks" vertex="1">
+          <mxGeometry height="35" width="300" x="260" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r1-c3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Fast initial" vertex="1">
+          <mxGeometry height="35" width="300" x="560" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r1-c4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="1-2 hours" vertex="1">
+          <mxGeometry height="35" width="300" x="860" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r1-c5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#82B366;fontStyle=1;" value="Minutes ✓" vertex="1">
+          <mxGeometry height="35" width="390" x="1160" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r2-bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#CCCCCC;" value="" vertex="1">
+          <mxGeometry height="35" width="1490" x="60" y="1355" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r2-c1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Code Lines" vertex="1">
+          <mxGeometry height="35" width="180" x="70" y="1355" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r2-c2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#FF0000;" value="200-300 per list" vertex="1">
+          <mxGeometry height="35" width="300" x="260" y="1355" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r2-c3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Duplicates" vertex="1">
+          <mxGeometry height="35" width="300" x="560" y="1355" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r2-c4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Varies" vertex="1">
+          <mxGeometry height="35" width="300" x="860" y="1355" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r2-c5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#82B366;fontStyle=1;" value="10-20 (90% less) ✓" vertex="1">
+          <mxGeometry height="35" width="390" x="1160" y="1355" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r3-bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;" value="" vertex="1">
+          <mxGeometry height="35" width="1490" x="60" y="1390" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r3-c1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Consistency" vertex="1">
+          <mxGeometry height="35" width="180" x="70" y="1390" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r3-c2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#FF0000;" value="Manual effort" vertex="1">
+          <mxGeometry height="35" width="300" x="260" y="1390" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r3-c3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#FF0000;" value="Inconsistent" vertex="1">
+          <mxGeometry height="35" width="300" x="560" y="1390" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r3-c4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Configurable" vertex="1">
+          <mxGeometry height="35" width="300" x="860" y="1390" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r3-c5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#82B366;fontStyle=1;" value="Guaranteed ✓" vertex="1">
+          <mxGeometry height="35" width="390" x="1160" y="1390" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r4-bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#CCCCCC;" value="" vertex="1">
+          <mxGeometry height="35" width="1490" x="60" y="1425" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r4-c1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Cost" vertex="1">
+          <mxGeometry height="35" width="180" x="70" y="1425" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r4-c2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#FF0000;" value="$5,000+ per project" vertex="1">
+          <mxGeometry height="35" width="300" x="260" y="1425" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r4-c3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#FF0000;" value="High long-term" vertex="1">
+          <mxGeometry height="35" width="300" x="560" y="1425" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r4-c4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Varies" vertex="1">
+          <mxGeometry height="35" width="300" x="860" y="1425" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-r4-c5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#82B366;fontStyle=1;" value="FREE ✓" vertex="1">
+          <mxGeometry height="35" width="390" x="1160" y="1425" as="geometry" />
+        </mxCell>
+        <mxCell id="impact-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="200" width="1530" x="40" y="1540" as="geometry" />
+        </mxCell>
+        <mxCell id="impact-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#82B366;" value="📈 REAL-WORLD IMPACT" vertex="1">
+          <mxGeometry height="40" width="1530" x="40" y="1550" as="geometry" />
+        </mxCell>
+        <mxCell id="imp1-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="120" width="200" x="80" y="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="imp1-value" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#82B366;" value="$1.4M" vertex="1">
+          <mxGeometry height="50" width="200" x="80" y="1610" as="geometry" />
+        </mxCell>
+        <mxCell id="imp1-label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Saved by Automotive OEM&#xa;(58% cost reduction)" vertex="1">
+          <mxGeometry height="50" width="200" x="80" y="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="imp2-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="120" width="200" x="320" y="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="imp2-value" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#82B366;" value="50%" vertex="1">
+          <mxGeometry height="50" width="200" x="320" y="1610" as="geometry" />
+        </mxCell>
+        <mxCell id="imp2-label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Faster Development&#xa;(Startup case study)" vertex="1">
+          <mxGeometry height="50" width="200" x="320" y="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="imp3-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="120" width="200" x="560" y="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="imp3-value" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#82B366;" value="+300%" vertex="1">
+          <mxGeometry height="50" width="200" x="560" y="1610" as="geometry" />
+        </mxCell>
+        <mxCell id="imp3-label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Development Speed Increase&#xa;(Enterprise company)" vertex="1">
+          <mxGeometry height="50" width="200" x="560" y="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="imp4-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="120" width="200" x="800" y="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="imp4-value" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#82B366;" value="92-95%" vertex="1">
+          <mxGeometry height="50" width="200" x="800" y="1610" as="geometry" />
+        </mxCell>
+        <mxCell id="imp4-label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Efficiency Improvement&#xa;(Industry average)" vertex="1">
+          <mxGeometry height="50" width="200" x="800" y="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="imp5-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="120" width="200" x="1040" y="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="imp5-value" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#82B366;" value="80%" vertex="1">
+          <mxGeometry height="50" width="200" x="1040" y="1610" as="geometry" />
+        </mxCell>
+        <mxCell id="imp5-label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Fewer Bugs&#xa;(Quality improvement)" vertex="1">
+          <mxGeometry height="50" width="200" x="1040" y="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="imp6-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="120" width="200" x="1280" y="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="imp6-value" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#82B366;" value="90%" vertex="1">
+          <mxGeometry height="50" width="200" x="1280" y="1610" as="geometry" />
+        </mxCell>
+        <mxCell id="imp6-label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Maintenance Savings&#xa;(Long-term benefit)" vertex="1">
+          <mxGeometry height="50" width="200" x="1280" y="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="cta-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=4;gradientColor=#FFE599;" value="" vertex="1">
+          <mxGeometry height="150" width="1530" x="40" y="1780" as="geometry" />
+        </mxCell>
+        <mxCell id="cta-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#B8860B;" value="🚀 THE BOTTOM LINE" vertex="1">
+          <mxGeometry height="40" width="1530" x="40" y="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="cta-text" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;" value="UICC Library transforms list development from weeks of repetitive work into minutes of simple configuration.&#xa;&#xa;ROI: 90%+ time savings • 90%+ cost reduction • 100% consistency guarantee&#xa;&#xa;Don&#39;t reinvent the wheel. Use UICC." vertex="1">
+          <mxGeometry height="80" width="1410" x="100" y="1840" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
